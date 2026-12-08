@@ -8,10 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo fortress\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-03 09:41+0000\n"
+"POT-Creation-Date: 2026-12-07 22:26+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -70,59 +71,67 @@ msgid ""
 "available for the platform to use:"
 msgstr ""
 
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:32
 msgid "Platform"
 msgstr ""
 
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:32
 msgid "Gazebo Versions"
 msgstr ""
 
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:32
+msgid "Ubuntu 26.04 Resolute"
+msgstr ""
+
+#: ../../../getstarted.md:32
+msgid ""
+"[Gazebo Jetty](/docs/jetty/install_ubuntu){.external} (recommended, also if "
+"using ROS 2 Lyrical) and [Gazebo Rotary](/docs/rotary/install_ubuntu)"
+"{.external} (recommended if using ROS 2 Rolling)"
+msgstr ""
+
+#: ../../../getstarted.md:34
 msgid "Ubuntu 24.04 Noble"
 msgstr ""
 
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:34
 msgid ""
-"[Gazebo Jetty](/docs/jetty/install_ubuntu){.external} (recommended), [Gazebo "
-"Harmonic](/docs/harmonic/install_ubuntu){.external} (recommended if using "
-"ROS 2 Jazzy) and [Gazebo Ionic](/docs/ionic/install_ubuntu){.external}"
+"[Gazebo Jetty](/docs/jetty/install_ubuntu){.external} (recommended) and "
+"[Gazebo Harmonic](/docs/harmonic/install_ubuntu){.external} (recommended if "
+"using ROS 2 Jazzy)"
 msgstr ""
 
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:35
 msgid "Ubuntu 22.04 Jammy"
 msgstr ""
 
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:35
 msgid ""
 "[Gazebo Harmonic](/docs/harmonic/install_ubuntu){.external} (recommended) "
 "and [Gazebo Fortress](/docs/fortress/install_ubuntu){.external} (recommended "
 "if using ROS 2 Humble)"
 msgstr ""
 
-#: ../../../getstarted.md:25
-msgid "Mac Ventura"
+#: ../../../getstarted.md:36
+msgid "macOS Sequoia arm64 (until August 2027)"
 msgstr ""
 
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:36
 msgid ""
-"[Gazebo Harmonic](/docs/harmonic/install_osx){.external} (recommended) and "
-"[Gazebo Fortress](/docs/fortress/install_osx){.external}"
+"[Gazebo Jetty](/docs/jetty/install_osx){.external} (recommended), [Gazebo "
+"Harmonic](/docs/harmonic/install_osx){.external} and [Gazebo Fortress](/docs/"
+"fortress/install_osx){.external}"
 msgstr ""
 
-#: ../../../getstarted.md:25
-msgid "Mac Monterey"
-msgstr ""
-
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:37
 msgid "Windows"
 msgstr ""
 
-#: ../../../getstarted.md:25
+#: ../../../getstarted.md:37
 msgid ""
-"Support via Conda-Forge is not fully functional, as there are known runtime "
-"issues [see this issue for details](https://github.com/gazebosim/gz-sim/"
-"issues/168)."
+"Experimental support for [Gazebo Jetty](/docs/jetty/install_windows)"
+"{.external} via conda-forge and Pixi. There are known runtime issues, [see "
+"this issue for details](https://github.com/gazebosim/gz-sim/issues/168)."
 msgstr ""
 
 #: ../../../getstarted.md:40
@@ -134,29 +143,23 @@ msgstr ""
 
 #: ../../../getstarted.md:45
 msgid ""
-"[Gazebo Jetty installation](/docs/jetty/install){.external} options "
-"(Expected: EOL 2031 May)"
+"[Gazebo Jetty (LTS) installation](/docs/jetty/install){.external} options "
+"(EOL 2031 May)"
 msgstr ""
 
 #: ../../../getstarted.md:46
-msgid ""
-"[Gazebo Ionic installation](/docs/ionic/install){.external} options (EOL "
-"2026 Dec)"
-msgstr ""
-
-#: ../../../getstarted.md:47
 msgid ""
 "[Gazebo Harmonic (LTS) installation](/docs/harmonic/install){.external} "
 "options (EOL 2029 May)"
 msgstr ""
 
-#: ../../../getstarted.md:48
+#: ../../../getstarted.md:47
 msgid ""
 "[Gazebo Fortress (LTS) installation](/docs/fortress/install){.external} "
 "options (EOL 2027 May)"
 msgstr ""
 
-#: ../../../getstarted.md:50
+#: ../../../getstarted.md:49
 msgid ""
 "If you want to test the latest, unreleased Gazebo changes from `main`, see "
 "the [Rotary release](/docs/rotary/rotary){.external} documentation. Rotary "
@@ -164,62 +167,62 @@ msgid ""
 "should stick to one of the binary releases above."
 msgstr ""
 
-#: ../../../getstarted.md:55
+#: ../../../getstarted.md:54
 msgid "Step 2: Run"
 msgstr ""
 
-#: ../../../getstarted.md:57
+#: ../../../getstarted.md:56
 msgid ""
 "After installing Gazebo in Step 1, you can launch Gazebo Sim, a 3D robotics "
 "simulator, from a terminal."
 msgstr ""
 
-#: ../../../getstarted.md:60
+#: ../../../getstarted.md:59
 msgid ""
 "If you are on macOS, see specific instructions in the [macOS section]"
 "(#macos)."
 msgstr ""
 
-#: ../../../getstarted.md:62
+#: ../../../getstarted.md:61
 msgid "Launch Gazebo by running:"
 msgstr ""
 
-#: ../../../getstarted.md:64
+#: ../../../getstarted.md:63
 msgid ""
 "gz sim shapes.sdf  # Fortress uses \"ign gazebo\" instead of \"gz sim\"\n"
 msgstr ""
 
-#: ../../../getstarted.md:68
+#: ../../../getstarted.md:67
 msgid ""
 "This command will launch both the Sim server and Sim GUI with a world that "
 "contains six simple shapes."
 msgstr ""
 
-#: ../../../getstarted.md:71
+#: ../../../getstarted.md:70
 msgid ""
 "Add the `-v 4` command line argument to generate error, warning, "
 "informational, and debugging messages on the console."
 msgstr ""
 
-#: ../../../getstarted.md:74
+#: ../../../getstarted.md:73
 msgid ""
 "gz sim shapes.sdf -v 4  # Fortress uses \"ign gazebo\" instead of \"gz "
 "sim\"\n"
 msgstr ""
 
-#: ../../../getstarted.md:78
+#: ../../../getstarted.md:77
 msgid ""
 "Gazebo Sim can also be run headless, i.e. without the GUI, by using the `-s` "
 "(server only) flag."
 msgstr ""
 
-#: ../../../getstarted.md:80
+#: ../../../getstarted.md:79
 msgid ""
 "gz sim -s shapes.sdf -v 4  # Fortress uses \"ign gazebo\" instead of \"gz "
 "sim\"\n"
 msgstr ""
 
-#: ../../../getstarted.md:84
+#: ../../../getstarted.md:83
 msgid ""
 "Similarly, the GUI can be run independently using the `-g` (gui only) flag. "
 "On start, the GUI will attempt to connect to a server instance. If a server "
@@ -227,18 +230,18 @@ msgid ""
 "instances is started."
 msgstr ""
 
-#: ../../../getstarted.md:89
+#: ../../../getstarted.md:88
 msgid "Step 3: Create your own world"
 msgstr ""
 
-#: ../../../getstarted.md:91
+#: ../../../getstarted.md:90
 msgid ""
 "[SDF](http://sdformat.org/) is used to specify the contents of simulation. "
 "Take a look at the available [SDF tutorials](http://sdformat.org/tutorials) "
 "to get started."
 msgstr ""
 
-#: ../../../getstarted.md:95
+#: ../../../getstarted.md:94
 msgid ""
 "Modifying an existing SDF world is also a good way to get started. Gazebo "
 "Sim ships with a number of [example SDF worlds](https://github.com/gazebosim/"
@@ -249,7 +252,7 @@ msgid ""
 "experience a particular feature."
 msgstr ""
 
-#: ../../../getstarted.md:103
+#: ../../../getstarted.md:102
 msgid ""
 "There are a wide variety of simulation resources at your disposal on "
 "[https://app.gazebosim.org/fuel](https://app.gazebosim.org/fuel). If you "
@@ -259,30 +262,31 @@ msgid ""
 "SDF file."
 msgstr ""
 
-#: ../../../getstarted.md:110
+#: ../../../getstarted.md:109
 msgid "![SDF model snippet](images/model_snippet.png)"
 msgstr ""
 
-#: ../../../getstarted.md:110
+#: ../../../getstarted.md:109
 msgid "SDF model snippet"
 msgstr ""
 
-#: ../../../getstarted.md:113
+#: ../../../getstarted.md:112
 msgid "Step 4: Explore and learn"
 msgstr ""
 
-#: ../../../getstarted.md:115
+#: ../../../getstarted.md:114
 msgid ""
 "This tutorial has covered the basics of getting started with Gazebo. There "
-"are more [versioned tutorials](/docs/citadel/tutorials){.external} covering "
+"are more [versioned tutorials](/docs/latest/tutorials){.external} covering "
 "the basics of the GUI, creating worlds and robots, and more."
 msgstr ""
 
-#: ../../../getstarted.md:119
+#: ../../../getstarted.md:118
 msgid ""
 "Each [Gazebo library](/libs){.external} also has a set of tutorials and "
 "examples. Explore these resources, and don't forget to ask questions and "
-"find solutions at [answers.gazebosim.org](http://answers.gazebosim.org)."
+"find solutions at [Robotics Stack Exchange](https://"
+"robotics.stackexchange.com/) (see [Support](support) for other channels)."
 msgstr ""
 
 #: ../../../getstarted.md:123
