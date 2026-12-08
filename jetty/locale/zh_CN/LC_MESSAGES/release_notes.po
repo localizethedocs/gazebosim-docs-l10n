@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo jetty\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-03 09:41+0000\n"
+"POT-Creation-Date: 2026-12-07 22:23+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -156,18 +156,19 @@ msgstr ""
 #: ../../../release_notes.md:78
 msgid ""
 "Occupancy grids are simple 2D maps that robots use for path planning. Open "
-"source navigation frameworks [like Nav2](https://docs.nav2.org/tutorials/"
-"docs/navigation2_with_slam.html) use these maps to guide robots safely to "
-"their destination. You can now easily export these occupancy grid maps from "
-"Gazebo using the `/scan_image` topic and running the following command:   "
-"`gz topic -t /start_exploration -m gz.msgs.Boolean -p 'data: true'`"
+"source navigation frameworks [like Nav2](https://docs.nav2.org/rolling/"
+"tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/) "
+"use these maps to guide robots safely to their destination. You can now "
+"easily export these occupancy grid maps from Gazebo using the `/scan_image` "
+"topic and running the following command:   `gz topic -t /start_exploration "
+"-m gz.msgs.Boolean -p 'data: true'`"
 msgstr ""
 
-#: ../../../release_notes.md:72
+#: ../../../release_notes.md:78
 msgid "<br />\n"
 msgstr ""
 
-#: ../../../release_notes.md:72
+#: ../../../release_notes.md:78
 msgid "\\\\\n"
 msgstr ""
 
@@ -340,23 +341,23 @@ msgstr ""
 msgid "Our top twenty contributors to the T\\&T Party are:"
 msgstr ""
 
-#: ../../../release_notes.md:159
+#: ../../../release_notes.md:184
 msgid "**Place**"
 msgstr ""
 
-#: ../../../release_notes.md:159
+#: ../../../release_notes.md:184
 msgid "**User**"
 msgstr ""
 
-#: ../../../release_notes.md:159
+#: ../../../release_notes.md:184
 msgid "**Points**"
 msgstr ""
 
-#: ../../../release_notes.md:159
+#: ../../../release_notes.md:184
 msgid "1"
 msgstr ""
 
-#: ../../../release_notes.md:159
+#: ../../../release_notes.md:184
 msgid ""
 "<img src=\"https://avatars.githubusercontent.com/u/126786356?v=4\" "
 "alt=\"akky20\" width=\"24\" height=\"24\">&emsp;**akky20**"

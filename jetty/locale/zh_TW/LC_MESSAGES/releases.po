@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo jetty\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-03 09:41+0000\n"
+"POT-Creation-Date: 2026-12-07 22:23+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -68,175 +68,177 @@ msgstr ""
 msgid "Release List"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:25
 msgid "Name"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:25
 msgid "Date"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:25
 msgid "EOL date"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:25
 msgid "Notes"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:25
 msgid "[Rotary](https://gazebosim.org/docs/rotary)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:27
 msgid "Rolling"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:27
 msgid "—"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:27
 msgid "Experimental"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:27
 msgid "M"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:27
 msgid "Mar, 2027"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:27
 msgid "Dec, 2028"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:27
 msgid "[Jetty](https://gazebosim.org/docs/jetty)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:29
 msgid "Sep, 2025"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:29
 msgid "May, 2031"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:29 ../../../releases.md:31 ../../../releases.md:33
 msgid "Long-term support (LTS)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:29
 msgid "[Ionic](https://gazebosim.org/docs/ionic)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:30
 msgid "Sep, 2024"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:30
 msgid "Dec, 2026"
 msgstr ""
 
-#: ../../../releases.md:0
-msgid "[Harmonic](https://gazebosim.org/docs/harmonic)"
-msgstr ""
-
-#: ../../../releases.md:0
-msgid "Sep, 2023"
-msgstr ""
-
-#: ../../../releases.md:0
-msgid "May, 2029"
-msgstr ""
-
-#: ../../../releases.md:0
-msgid "[Garden](https://gazebosim.org/docs/garden)"
-msgstr ""
-
-#: ../../../releases.md:0
-msgid "Sep, 2022"
-msgstr ""
-
-#: ../../../releases.md:0
-msgid "Nov, 2024"
-msgstr ""
-
-#: ../../../releases.md:0
+#: ../../../releases.md:30 ../../../releases.md:32 ../../../releases.md:34
+#: ../../../releases.md:35 ../../../releases.md:36 ../../../releases.md:37
+#: ../../../releases.md:38
 msgid "End of life (EOL)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:30
+msgid "[Harmonic](https://gazebosim.org/docs/harmonic)"
+msgstr ""
+
+#: ../../../releases.md:31
+msgid "Sep, 2023"
+msgstr ""
+
+#: ../../../releases.md:31
+msgid "May, 2029"
+msgstr ""
+
+#: ../../../releases.md:31
+msgid "[Garden](https://gazebosim.org/docs/garden)"
+msgstr ""
+
+#: ../../../releases.md:32
+msgid "Sep, 2022"
+msgstr ""
+
+#: ../../../releases.md:32
+msgid "Nov, 2024"
+msgstr ""
+
+#: ../../../releases.md:32
 msgid "[Fortress](https://gazebosim.org/docs/fortress)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:33
 msgid "Sep, 2021"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:33
 msgid "May, 2027"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:33
 msgid "[Edifice](https://gazebosim.org/docs/edifice)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:34
 msgid "Mar, 2021"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:34
 msgid "Mar, 2022"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:34
 msgid "[Dome](https://gazebosim.org/docs/dome)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:35
 msgid "Sep, 2020"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:35
 msgid "Dec, 2021"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:35
 msgid "[Citadel](https://gazebosim.org/docs/citadel)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:36
 msgid "Dec, 2019"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:36
 msgid "Dec, 2024"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:36
 msgid "[Blueprint](https://gazebosim.org/docs/blueprint)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:37
 msgid "May, 2019"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:37
 msgid "Dec, 2020"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:37
 msgid "[Acropolis](https://gazebosim.org/docs/acropolis)"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:38
 msgid "Feb, 2019"
 msgstr ""
 
-#: ../../../releases.md:0
+#: ../../../releases.md:38
 msgid "Sep, 2019"
 msgstr ""
 
@@ -290,27 +292,27 @@ msgstr ""
 msgid "Example of function `foo` deprecated and replaced by function `bar`:"
 msgstr ""
 
-#: ../../../releases.md:40
+#: ../../../releases.md:82
 msgid "Version"
 msgstr ""
 
-#: ../../../releases.md:40
+#: ../../../releases.md:82
 msgid "API"
 msgstr ""
 
-#: ../../../releases.md:40
+#: ../../../releases.md:82
 msgid "gz-(N)"
 msgstr ""
 
-#: ../../../releases.md:40
+#: ../../../releases.md:82
 msgid "void foo();"
 msgstr ""
 
-#: ../../../releases.md:40
+#: ../../../releases.md:82
 msgid "gz-(N+1)"
 msgstr ""
 
-#: ../../../releases.md:40
+#: ../../../releases.md:82
 msgid "void foo() GZ_DEPRECATED(N+1); <br> void bar();"
 msgstr ""
 
@@ -318,11 +320,11 @@ msgstr ""
 msgid "<br>"
 msgstr ""
 
-#: ../../../releases.md:40
+#: ../../../releases.md:82
 msgid "gz-(N+2)"
 msgstr ""
 
-#: ../../../releases.md:40
+#: ../../../releases.md:82
 msgid "void bar();"
 msgstr ""
 
