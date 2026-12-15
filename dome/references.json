@@ -37,9 +37,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-12-03 12:43:08 -0600",
-      "hash" : "bc1635afad3a7595e00310530a07b372a189f34d",
-      "title" : "Mark Gazebo Ionic as EOL (#735)"
+      "date" : "2026-12-09 15:34:07 -0600",
+      "hash" : "81835c570cc901ded3f10ae1d090d483ebec70c2",
+      "title" : "Docs: add how to cite Gazebo (#737)"
     }
   },
   "type" : "branch",
