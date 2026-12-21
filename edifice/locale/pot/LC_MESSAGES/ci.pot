@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo edifice\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:42+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -149,12 +149,12 @@ msgstr ""
 msgid "Where dependencies come from?"
 msgstr ""
 
-#: ../../../ci.md:53 ../../../ci.md:55 ../../../ci.md:56 ../../../ci.md:57
-#: ../../../ci.md:58 ../../../ci.md:214
+#: ../../../ci.md:55 ../../../ci.md:56 ../../../ci.md:57 ../../../ci.md:58
+#: ../../../ci.md:59 ../../../ci.md:214
 msgid "Jenkins"
 msgstr ""
 
-#: ../../../ci.md:53
+#: ../../../ci.md:55
 msgid "`<library>-ci-pr_any-ubuntu-auto-amd64`"
 msgstr ""
 
@@ -170,7 +170,7 @@ msgstr ""
 msgid "Stable binaries for stable branches, nightlies for `main`"
 msgstr ""
 
-#: ../../../ci.md:55
+#: ../../../ci.md:56
 msgid "`<library>-ci-pr_any-homebrew-amd64`"
 msgstr ""
 
@@ -182,7 +182,7 @@ msgstr ""
 msgid "Homebrew binaries bottled from `osrf/simulation` tap"
 msgstr ""
 
-#: ../../../ci.md:56
+#: ../../../ci.md:57
 msgid "`<library>-ci-pr_any-windows*-amd64`"
 msgstr ""
 
@@ -202,7 +202,7 @@ msgstr ""
 msgid "External dependencies from custom tarballs"
 msgstr ""
 
-#: ../../../ci.md:57
+#: ../../../ci.md:58
 msgid "`<library>-pr-win`"
 msgstr ""
 
@@ -222,7 +222,7 @@ msgid ""
 "build/vcpkg?view=msvc-160), Gazebo dependencies built from source with colcon"
 msgstr ""
 
-#: ../../../ci.md:58
+#: ../../../ci.md:59
 msgid "`<library>-abichecker-any_to_any-ubuntu_auto-amd64`"
 msgstr ""
 
@@ -234,12 +234,12 @@ msgstr ""
 msgid "Stable binaries"
 msgstr ""
 
-#: ../../../ci.md:59 ../../../ci.md:60 ../../../ci.md:61 ../../../ci.md:62
-#: ../../../ci.md:63 ../../../ci.md:202
+#: ../../../ci.md:60 ../../../ci.md:61 ../../../ci.md:62 ../../../ci.md:63
+#: ../../../ci.md:64 ../../../ci.md:202
 msgid "Actions"
 msgstr ""
 
-#: ../../../ci.md:59
+#: ../../../ci.md:60
 msgid "`Ubuntu CI / Ubuntu * CI`"
 msgstr ""
 
@@ -253,7 +253,7 @@ msgid ""
 "coverage results"
 msgstr ""
 
-#: ../../../ci.md:60
+#: ../../../ci.md:61
 msgid "`DCO`"
 msgstr ""
 
@@ -265,7 +265,7 @@ msgstr ""
 msgid "Checks that all commits are signed correctly"
 msgstr ""
 
-#: ../../../ci.md:61
+#: ../../../ci.md:62
 msgid "`PR Collection Labeler`"
 msgstr ""
 
@@ -273,7 +273,7 @@ msgstr ""
 msgid "Adds collection labels according to the target branch"
 msgstr ""
 
-#: ../../../ci.md:62
+#: ../../../ci.md:63
 msgid "`Ticket opened`"
 msgstr ""
 
@@ -283,7 +283,7 @@ msgid ""
 "orgs/gazebosim/projects/3)"
 msgstr ""
 
-#: ../../../ci.md:63
+#: ../../../ci.md:64
 msgid "`codecov/*`"
 msgstr ""
 

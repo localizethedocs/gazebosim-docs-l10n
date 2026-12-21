@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo edifice\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:42+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -329,7 +329,7 @@ msgstr ""
 msgid "Primary Focus"
 msgstr ""
 
-#: ../../../roadmap.md:157
+#: ../../../roadmap.md:159
 msgid "**Feature Freeze**"
 msgstr ""
 
@@ -345,7 +345,7 @@ msgstr ""
 msgid "Stabilize new features, merge pre-existing PRs."
 msgstr ""
 
-#: ../../../roadmap.md:159
+#: ../../../roadmap.md:160
 msgid "**Code Freeze**"
 msgstr ""
 
@@ -357,7 +357,7 @@ msgstr ""
 msgid "Bug fixes only."
 msgstr ""
 
-#: ../../../roadmap.md:160
+#: ../../../roadmap.md:161
 msgid "**Tutorial Party**"
 msgstr ""
 
@@ -373,7 +373,7 @@ msgstr ""
 msgid "Community testing, tutorial verification."
 msgstr ""
 
-#: ../../../roadmap.md:161
+#: ../../../roadmap.md:162
 msgid "**Internal QA/Demo Prep**"
 msgstr ""
 
@@ -389,7 +389,7 @@ msgstr ""
 msgid "Final package releases and feature demo preparation."
 msgstr ""
 
-#: ../../../roadmap.md:162
+#: ../../../roadmap.md:163
 msgid "**Community Meeting**"
 msgstr ""
 
@@ -405,7 +405,7 @@ msgstr ""
 msgid "Feature showcase."
 msgstr ""
 
-#: ../../../roadmap.md:163
+#: ../../../roadmap.md:164
 msgid "**Official Announcement**"
 msgstr ""
 
