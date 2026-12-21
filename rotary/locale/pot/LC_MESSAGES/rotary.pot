@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo rotary\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:06+0000\n"
+"POT-Creation-Date: 2026-12-21 18:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -69,7 +69,7 @@ msgstr ""
 msgid "Rotary alias"
 msgstr ""
 
-#: ../../../rotary.md:30
+#: ../../../rotary.md:32
 msgid "`libgz-cmake-dev`"
 msgstr ""
 
@@ -77,7 +77,7 @@ msgstr ""
 msgid "`libgz-rotary-cmake-dev`"
 msgstr ""
 
-#: ../../../rotary.md:32
+#: ../../../rotary.md:33
 msgid "`gz-plugin-cli`"
 msgstr ""
 
@@ -85,7 +85,7 @@ msgstr ""
 msgid "`gz-rotary-plugin-cli`"
 msgstr ""
 
-#: ../../../rotary.md:33
+#: ../../../rotary.md:34
 msgid "`python3-gz-math`"
 msgstr ""
 
@@ -93,7 +93,7 @@ msgstr ""
 msgid "`python3-gz-rotary-math`"
 msgstr ""
 
-#: ../../../rotary.md:34
+#: ../../../rotary.md:35
 msgid "`libsdformat-dev` (*)"
 msgstr ""
 
@@ -115,7 +115,7 @@ msgstr ""
 msgid "Regular formula"
 msgstr ""
 
-#: ../../../rotary.md:42
+#: ../../../rotary.md:44
 msgid "`gz-mathN`"
 msgstr ""
 
@@ -123,7 +123,7 @@ msgstr ""
 msgid "`gz-rotary-math`"
 msgstr ""
 
-#: ../../../rotary.md:44
+#: ../../../rotary.md:45
 msgid "`sdformatN`"
 msgstr ""
 
