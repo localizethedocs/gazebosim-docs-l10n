@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo jetty\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:23+0000\n"
+"POT-Creation-Date: 2026-12-21 18:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -62,168 +62,271 @@ msgstr ""
 msgid "Gazebo Sim"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:15
 msgid "Air pressure"
 msgstr ""
 
-#: ../../../comparison.md:13 ../../../comparison.md:32
-#: ../../../comparison.md:35 ../../../comparison.md:52
-#: ../../../comparison.md:78 ../../../comparison.md:81
-#: ../../../comparison.md:86 ../../../comparison.md:105
-#: ../../../comparison.md:137 ../../../comparison.md:157
-#: ../../../comparison.md:187 ../../../comparison.md:233
-#: ../../../comparison.md:254 ../../../comparison.md:267
-#: ../../../comparison.md:272 ../../../comparison.md:307
-#: ../../../comparison.md:316 ../../../comparison.md:320
-#: ../../../comparison.md:325 ../../../comparison.md:327
+#: ../../../comparison.md:15 ../../../comparison.md:17
+#: ../../../comparison.md:21 ../../../comparison.md:26
+#: ../../../comparison.md:30 ../../../comparison.md:33
+#: ../../../comparison.md:34 ../../../comparison.md:36
+#: ../../../comparison.md:37 ../../../comparison.md:55
+#: ../../../comparison.md:80 ../../../comparison.md:85
+#: ../../../comparison.md:87 ../../../comparison.md:88
+#: ../../../comparison.md:89 ../../../comparison.md:91
+#: ../../../comparison.md:95 ../../../comparison.md:102
+#: ../../../comparison.md:111 ../../../comparison.md:112
+#: ../../../comparison.md:114 ../../../comparison.md:115
+#: ../../../comparison.md:117 ../../../comparison.md:122
+#: ../../../comparison.md:129 ../../../comparison.md:130
+#: ../../../comparison.md:138 ../../../comparison.md:160
+#: ../../../comparison.md:161 ../../../comparison.md:189
+#: ../../../comparison.md:236 ../../../comparison.md:237
+#: ../../../comparison.md:238 ../../../comparison.md:255
+#: ../../../comparison.md:256 ../../../comparison.md:270
+#: ../../../comparison.md:271 ../../../comparison.md:272
+#: ../../../comparison.md:276 ../../../comparison.md:278
+#: ../../../comparison.md:279 ../../../comparison.md:280
+#: ../../../comparison.md:281 ../../../comparison.md:282
+#: ../../../comparison.md:283 ../../../comparison.md:315
+#: ../../../comparison.md:317 ../../../comparison.md:318
+#: ../../../comparison.md:322 ../../../comparison.md:323
+#: ../../../comparison.md:324 ../../../comparison.md:327
+#: ../../../comparison.md:328 ../../../comparison.md:329
 msgid "✕"
 msgstr ""
 
-#: ../../../comparison.md:13 ../../../comparison.md:31
-#: ../../../comparison.md:32 ../../../comparison.md:35
-#: ../../../comparison.md:41 ../../../comparison.md:52
-#: ../../../comparison.md:55 ../../../comparison.md:56
-#: ../../../comparison.md:57 ../../../comparison.md:59
-#: ../../../comparison.md:70 ../../../comparison.md:78
-#: ../../../comparison.md:81 ../../../comparison.md:86
+#: ../../../comparison.md:15 ../../../comparison.md:16
+#: ../../../comparison.md:17 ../../../comparison.md:18
+#: ../../../comparison.md:19 ../../../comparison.md:20
+#: ../../../comparison.md:21 ../../../comparison.md:22
+#: ../../../comparison.md:23 ../../../comparison.md:24
+#: ../../../comparison.md:25 ../../../comparison.md:26
+#: ../../../comparison.md:27 ../../../comparison.md:28
+#: ../../../comparison.md:29 ../../../comparison.md:30
+#: ../../../comparison.md:31 ../../../comparison.md:32
+#: ../../../comparison.md:33 ../../../comparison.md:34
+#: ../../../comparison.md:35 ../../../comparison.md:36
+#: ../../../comparison.md:37 ../../../comparison.md:38
+#: ../../../comparison.md:39 ../../../comparison.md:43
+#: ../../../comparison.md:44 ../../../comparison.md:45
+#: ../../../comparison.md:46 ../../../comparison.md:47
+#: ../../../comparison.md:48 ../../../comparison.md:54
+#: ../../../comparison.md:56 ../../../comparison.md:57
+#: ../../../comparison.md:58 ../../../comparison.md:59
+#: ../../../comparison.md:60 ../../../comparison.md:61
+#: ../../../comparison.md:62 ../../../comparison.md:63
+#: ../../../comparison.md:64 ../../../comparison.md:65
+#: ../../../comparison.md:66 ../../../comparison.md:67
+#: ../../../comparison.md:68 ../../../comparison.md:69
+#: ../../../comparison.md:70 ../../../comparison.md:71
+#: ../../../comparison.md:72 ../../../comparison.md:80
+#: ../../../comparison.md:81 ../../../comparison.md:82
+#: ../../../comparison.md:83 ../../../comparison.md:84
+#: ../../../comparison.md:85 ../../../comparison.md:86
+#: ../../../comparison.md:87 ../../../comparison.md:88
+#: ../../../comparison.md:89 ../../../comparison.md:90
+#: ../../../comparison.md:91 ../../../comparison.md:92
+#: ../../../comparison.md:93 ../../../comparison.md:94
+#: ../../../comparison.md:95 ../../../comparison.md:96
+#: ../../../comparison.md:97 ../../../comparison.md:98
+#: ../../../comparison.md:99 ../../../comparison.md:100
+#: ../../../comparison.md:102 ../../../comparison.md:103
 #: ../../../comparison.md:104 ../../../comparison.md:105
-#: ../../../comparison.md:134 ../../../comparison.md:137
-#: ../../../comparison.md:149 ../../../comparison.md:152
-#: ../../../comparison.md:154 ../../../comparison.md:157
-#: ../../../comparison.md:163 ../../../comparison.md:169
-#: ../../../comparison.md:178 ../../../comparison.md:181
-#: ../../../comparison.md:187 ../../../comparison.md:190
-#: ../../../comparison.md:197 ../../../comparison.md:200
-#: ../../../comparison.md:205 ../../../comparison.md:212
-#: ../../../comparison.md:216 ../../../comparison.md:230
-#: ../../../comparison.md:233 ../../../comparison.md:249
-#: ../../../comparison.md:251 ../../../comparison.md:254
-#: ../../../comparison.md:267 ../../../comparison.md:272
-#: ../../../comparison.md:299 ../../../comparison.md:302
-#: ../../../comparison.md:307 ../../../comparison.md:315
-#: ../../../comparison.md:316 ../../../comparison.md:319
-#: ../../../comparison.md:320 ../../../comparison.md:325
-#: ../../../comparison.md:327
+#: ../../../comparison.md:106 ../../../comparison.md:107
+#: ../../../comparison.md:108 ../../../comparison.md:109
+#: ../../../comparison.md:110 ../../../comparison.md:111
+#: ../../../comparison.md:112 ../../../comparison.md:113
+#: ../../../comparison.md:114 ../../../comparison.md:115
+#: ../../../comparison.md:116 ../../../comparison.md:117
+#: ../../../comparison.md:118 ../../../comparison.md:119
+#: ../../../comparison.md:120 ../../../comparison.md:121
+#: ../../../comparison.md:122 ../../../comparison.md:123
+#: ../../../comparison.md:124 ../../../comparison.md:125
+#: ../../../comparison.md:126 ../../../comparison.md:127
+#: ../../../comparison.md:128 ../../../comparison.md:129
+#: ../../../comparison.md:130 ../../../comparison.md:136
+#: ../../../comparison.md:137 ../../../comparison.md:138
+#: ../../../comparison.md:139 ../../../comparison.md:140
+#: ../../../comparison.md:141 ../../../comparison.md:142
+#: ../../../comparison.md:143 ../../../comparison.md:144
+#: ../../../comparison.md:145 ../../../comparison.md:151
+#: ../../../comparison.md:152 ../../../comparison.md:153
+#: ../../../comparison.md:154 ../../../comparison.md:155
+#: ../../../comparison.md:156 ../../../comparison.md:157
+#: ../../../comparison.md:158 ../../../comparison.md:159
+#: ../../../comparison.md:160 ../../../comparison.md:161
+#: ../../../comparison.md:162 ../../../comparison.md:163
+#: ../../../comparison.md:164 ../../../comparison.md:165
+#: ../../../comparison.md:171 ../../../comparison.md:172
+#: ../../../comparison.md:173 ../../../comparison.md:174
+#: ../../../comparison.md:180 ../../../comparison.md:181
+#: ../../../comparison.md:182 ../../../comparison.md:183
+#: ../../../comparison.md:189 ../../../comparison.md:190
+#: ../../../comparison.md:191 ../../../comparison.md:192
+#: ../../../comparison.md:193 ../../../comparison.md:199
+#: ../../../comparison.md:200 ../../../comparison.md:201
+#: ../../../comparison.md:202 ../../../comparison.md:203
+#: ../../../comparison.md:204 ../../../comparison.md:205
+#: ../../../comparison.md:206 ../../../comparison.md:207
+#: ../../../comparison.md:208 ../../../comparison.md:209
+#: ../../../comparison.md:210 ../../../comparison.md:211
+#: ../../../comparison.md:212 ../../../comparison.md:213
+#: ../../../comparison.md:214 ../../../comparison.md:215
+#: ../../../comparison.md:216 ../../../comparison.md:217
+#: ../../../comparison.md:218 ../../../comparison.md:219
+#: ../../../comparison.md:220 ../../../comparison.md:221
+#: ../../../comparison.md:222 ../../../comparison.md:223
+#: ../../../comparison.md:224 ../../../comparison.md:225
+#: ../../../comparison.md:226 ../../../comparison.md:227
+#: ../../../comparison.md:228 ../../../comparison.md:229
+#: ../../../comparison.md:230 ../../../comparison.md:231
+#: ../../../comparison.md:232 ../../../comparison.md:233
+#: ../../../comparison.md:234 ../../../comparison.md:235
+#: ../../../comparison.md:236 ../../../comparison.md:237
+#: ../../../comparison.md:238 ../../../comparison.md:239
+#: ../../../comparison.md:240 ../../../comparison.md:241
+#: ../../../comparison.md:251 ../../../comparison.md:252
+#: ../../../comparison.md:253 ../../../comparison.md:254
+#: ../../../comparison.md:255 ../../../comparison.md:256
+#: ../../../comparison.md:257 ../../../comparison.md:258
+#: ../../../comparison.md:259 ../../../comparison.md:260
+#: ../../../comparison.md:269 ../../../comparison.md:270
+#: ../../../comparison.md:273 ../../../comparison.md:274
+#: ../../../comparison.md:277 ../../../comparison.md:278
+#: ../../../comparison.md:279 ../../../comparison.md:280
+#: ../../../comparison.md:281 ../../../comparison.md:282
+#: ../../../comparison.md:283 ../../../comparison.md:301
+#: ../../../comparison.md:302 ../../../comparison.md:303
+#: ../../../comparison.md:309 ../../../comparison.md:310
+#: ../../../comparison.md:311 ../../../comparison.md:312
+#: ../../../comparison.md:313 ../../../comparison.md:314
+#: ../../../comparison.md:316 ../../../comparison.md:318
+#: ../../../comparison.md:320 ../../../comparison.md:321
+#: ../../../comparison.md:322 ../../../comparison.md:323
+#: ../../../comparison.md:324 ../../../comparison.md:325
+#: ../../../comparison.md:326 ../../../comparison.md:328
+#: ../../../comparison.md:329
 msgid "✓"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:16
 msgid "Altimeter"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:17
 msgid "Bounding Box camera"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:18
 msgid "Camera"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:19
 msgid "Contact sensor"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:20
 msgid "Depth camera"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:21
 msgid "Doppler Velocity Log (DVL)"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:22
 msgid "Force-torque"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:23
 msgid "GPS / NavSat"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:24
 msgid "GPU Ray"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:24
 msgid "✓ Renamed to GPU Lidar"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:25
 msgid "IMU"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:26
 msgid "Logical audio sensor"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:27
 msgid "Logical camera"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:28
 msgid "Magnetometer"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:29
 msgid "Multi-camera"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:29
 msgid "✕  Use individual cameras with same update rate"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:30
 msgid "Optical tactile sensor"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:31
 msgid "Ray"
 msgstr ""
 
-#: ../../../comparison.md:13
+#: ../../../comparison.md:31
 msgid "[Issue](https://github.com/gazebosim/gz-sensors/issues/26)"
 msgstr ""
 
-#: ../../../comparison.md:31
+#: ../../../comparison.md:32
 msgid "RFID sensor and tag"
 msgstr ""
 
-#: ../../../comparison.md:31
+#: ../../../comparison.md:32
 msgid "[Issue](https://github.com/gazebosim/gz-sensors/issues/27)"
 msgstr ""
 
-#: ../../../comparison.md:32
+#: ../../../comparison.md:33
 msgid "RGBD camera"
 msgstr ""
 
-#: ../../../comparison.md:32
+#: ../../../comparison.md:34
 msgid "Segmentation camera"
 msgstr ""
 
-#: ../../../comparison.md:32
+#: ../../../comparison.md:35
 msgid "Sonar"
 msgstr ""
 
-#: ../../../comparison.md:32
+#: ../../../comparison.md:35
 msgid "[Issue](https://github.com/gazebosim/gz-sensors/issues/19)"
 msgstr ""
 
-#: ../../../comparison.md:35
+#: ../../../comparison.md:36
 msgid "Thermal camera"
 msgstr ""
 
-#: ../../../comparison.md:35
+#: ../../../comparison.md:37
 msgid "Triggered camera"
 msgstr ""
 
-#: ../../../comparison.md:35
+#: ../../../comparison.md:38
 msgid "Wide-angle camera"
 msgstr ""
 
-#: ../../../comparison.md:35
+#: ../../../comparison.md:39
 msgid "Wireless"
 msgstr ""
 
-#: ../../../comparison.md:35
+#: ../../../comparison.md:39
 msgid "✓ RFComms"
 msgstr ""
 
@@ -231,27 +334,27 @@ msgstr ""
 msgid "Sensor features"
 msgstr ""
 
-#: ../../../comparison.md:41
+#: ../../../comparison.md:43
 msgid "Custom update rate"
 msgstr ""
 
-#: ../../../comparison.md:41
+#: ../../../comparison.md:44
 msgid "Gaussian noise"
 msgstr ""
 
-#: ../../../comparison.md:41
+#: ../../../comparison.md:45
 msgid "Custom sensors"
 msgstr ""
 
-#: ../../../comparison.md:41
+#: ../../../comparison.md:46
 msgid "Laser retroreflection"
 msgstr ""
 
-#: ../../../comparison.md:41
+#: ../../../comparison.md:47
 msgid "Camera distortion"
 msgstr ""
 
-#: ../../../comparison.md:41
+#: ../../../comparison.md:48
 msgid "Performance metrics"
 msgstr ""
 
@@ -265,113 +368,114 @@ msgstr ""
 msgid "Feature"
 msgstr ""
 
-#: ../../../comparison.md:52
+#: ../../../comparison.md:54
 msgid "SDF frame semantics"
 msgstr ""
 
-#: ../../../comparison.md:52
+#: ../../../comparison.md:55
 msgid "SDF parametrization"
 msgstr ""
 
-#: ../../../comparison.md:52
+#: ../../../comparison.md:55
 msgid "[✓](http://sdformat.org/tutorials?tut=param_passing_proposal)"
 msgstr ""
 
-#: ../../../comparison.md:55
+#: ../../../comparison.md:56
 msgid "Load models from local files"
 msgstr ""
 
-#: ../../../comparison.md:55
+#: ../../../comparison.md:56
 msgid "[✓](https://gazebosim.org/api/gazebo/6.6/resources.html)"
 msgstr ""
 
-#: ../../../comparison.md:56
+#: ../../../comparison.md:57
 msgid "Closed kinematic chains"
 msgstr ""
 
-#: ../../../comparison.md:56
+#: ../../../comparison.md:57
 msgid "[Issue](https://github.com/gazebosim/gz-physics/issues/25)"
 msgstr ""
 
-#: ../../../comparison.md:57 ../../../comparison.md:307
+#: ../../../comparison.md:58 ../../../comparison.md:309
 msgid "Nested models"
 msgstr ""
 
-#: ../../../comparison.md:57
+#: ../../../comparison.md:59
 msgid "Populations"
 msgstr ""
 
-#: ../../../comparison.md:57
+#: ../../../comparison.md:59
 msgid "[Issue](https://github.com/gazebosim/gz-sim/issues/240)"
 msgstr ""
 
-#: ../../../comparison.md:59
+#: ../../../comparison.md:60
 msgid "Actors"
 msgstr ""
 
-#: ../../../comparison.md:59
+#: ../../../comparison.md:61
 msgid "Markers"
 msgstr ""
 
-#: ../../../comparison.md:59
+#: ../../../comparison.md:62
 msgid "Heightmaps"
 msgstr ""
 
-#: ../../../comparison.md:59
+#: ../../../comparison.md:63
 msgid "DEM (Digital Elevation Models)"
 msgstr ""
 
-#: ../../../comparison.md:59
+#: ../../../comparison.md:64
 msgid "Polylines"
 msgstr ""
 
-#: ../../../comparison.md:59 ../../../comparison.md:132
+#: ../../../comparison.md:65 ../../../comparison.md:132
 msgid "World plugins"
 msgstr ""
 
-#: ../../../comparison.md:59
+#: ../../../comparison.md:65 ../../../comparison.md:66
+#: ../../../comparison.md:67
 msgid "✓ Now called System plugin"
 msgstr ""
 
-#: ../../../comparison.md:59 ../../../comparison.md:76
+#: ../../../comparison.md:66 ../../../comparison.md:76
 msgid "Model plugins"
 msgstr ""
 
-#: ../../../comparison.md:59 ../../../comparison.md:147
+#: ../../../comparison.md:67 ../../../comparison.md:147
 msgid "Sensor plugins"
 msgstr ""
 
-#: ../../../comparison.md:59 ../../../comparison.md:167
+#: ../../../comparison.md:68 ../../../comparison.md:167
 msgid "Visual plugins"
 msgstr ""
 
-#: ../../../comparison.md:59 ../../../comparison.md:176
+#: ../../../comparison.md:69 ../../../comparison.md:176
 msgid "GUI plugins"
 msgstr ""
 
-#: ../../../comparison.md:59
+#: ../../../comparison.md:69
 msgid "✓ Gazebo GUI plugins and Gazebo GUI systems"
 msgstr ""
 
-#: ../../../comparison.md:59 ../../../comparison.md:185
+#: ../../../comparison.md:70 ../../../comparison.md:185
 msgid "System plugins"
 msgstr ""
 
-#: ../../../comparison.md:59
+#: ../../../comparison.md:70
 msgid ""
 "✓ Through Gazebo Launch (deprecated, see [Migration guide](https://"
 "github.com/gazebosim/gz-launch/blob/gz-launch9/Migration.md))"
 msgstr ""
 
-#: ../../../comparison.md:70
+#: ../../../comparison.md:71
 msgid "SDF python bindings"
 msgstr ""
 
-#: ../../../comparison.md:70
+#: ../../../comparison.md:71 ../../../comparison.md:72
 msgid "x"
 msgstr ""
 
-#: ../../../comparison.md:70
+#: ../../../comparison.md:72
 msgid "SDF <-> Mujoco MJCF"
 msgstr ""
 
@@ -385,422 +489,422 @@ msgstr ""
 msgid "Plugin"
 msgstr ""
 
-#: ../../../comparison.md:78
+#: ../../../comparison.md:80
 msgid "AckermannSteering"
 msgstr ""
 
-#: ../../../comparison.md:78
+#: ../../../comparison.md:81
 msgid "ActorPlugin"
 msgstr ""
 
-#: ../../../comparison.md:78
+#: ../../../comparison.md:81
 msgid ""
 "✕ See [FollowActor](https://github.com/gazebosim/gz-sim/blob/main/src/"
 "systems/follow_actor/FollowActor.hh) for a demo of Actor APIs"
 msgstr ""
 
-#: ../../../comparison.md:81
+#: ../../../comparison.md:82
 msgid "ActuatorPlugin"
 msgstr ""
 
-#: ../../../comparison.md:81
+#: ../../../comparison.md:83
 msgid "ArduCopterPlugin"
 msgstr ""
 
-#: ../../../comparison.md:81
+#: ../../../comparison.md:84
 msgid "AttachLightPlugin"
 msgstr ""
 
-#: ../../../comparison.md:81
+#: ../../../comparison.md:84
 msgid "✕ Does not apply, use SDF"
 msgstr ""
 
-#: ../../../comparison.md:81
+#: ../../../comparison.md:85
 msgid "Breadcrumbs"
 msgstr ""
 
-#: ../../../comparison.md:81
+#: ../../../comparison.md:86
 msgid "BuoyancyPlugin"
 msgstr ""
 
-#: ../../../comparison.md:81
+#: ../../../comparison.md:86
 msgid ""
 "[✓](https://github.com/gazebosim/gz-sim/blob/ign-gazebo6/examples/worlds/"
 "buoyancy.sdf)"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:87
 msgid "CartDemoPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:88
 msgid "CessnaPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:89
 msgid "DetachableJoint"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:90
 msgid "DiffDrivePlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:91
 msgid "DriveToPoseController"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:92
 msgid "ElevatorPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:93
 msgid "FlashLightPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:94
 msgid "FollowerPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:95
 msgid "FreeSpaceExplorer"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:96
 msgid "GimbalSmall2dPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:97
 msgid "GravityCompensationPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:98
 msgid "HarnessPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:99
 msgid "HydraDemoPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:100
 msgid "InitialVelocityPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:100
 msgid "✓ (use VelocityControl or JointController)"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:101
 msgid "JointControlPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:101
 msgid "✓ (force / pos / vel, from SDF)"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:101
 msgid "✓ (vel, from msg)"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:102
 msgid "JointStatePublisher"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:103
 msgid "JointTrajectoryPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86
+#: ../../../comparison.md:104
 msgid "KeysToCmdVelPlugin"
 msgstr ""
 
-#: ../../../comparison.md:86 ../../../comparison.md:104
+#: ../../../comparison.md:104 ../../../comparison.md:105
 msgid ""
 "Use `gz::gui::KeyPublisher` with `gz::gazebo::systems::TriggeredPublisher`"
 msgstr ""
 
-#: ../../../comparison.md:104
+#: ../../../comparison.md:105
 msgid "KeysToJointsPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:106
 msgid "LedPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:107
 msgid "LiftDragPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:108
 msgid "LinearBatteryConsumerPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:109
 msgid "LinearBatteryPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:110
 msgid "LinkPlot3DPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:110
 msgid "✓ (renamed to Plot3D)"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:111
 msgid "LookupWheelSlipPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:112
 msgid "MecanumDrive"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:113
 msgid "MudPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:114
 msgid "MulticopterMotorModel"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:115
 msgid "OdometryPublisherPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:116
 msgid "PlaneDemoPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:117
 msgid "PosePublisher"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:118
 msgid "RandomVelocityPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:119
 msgid "RegionEventBoxPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:120
 msgid "SimpleTrackedVehiclePlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:121
 msgid "SkidSteerDrivePlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:122
 msgid "SphereAtlasDemoPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:123
 msgid "TouchPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:124
 msgid "TrackedVehiclePlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:125
 msgid "VariableGearboxPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:126
 msgid "VehiclePlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:127
 msgid "WheelSlipPlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:128
 msgid "WheelTrackedVehiclePlugin"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:129
 msgid "KineticEnergyMonitor"
 msgstr ""
 
-#: ../../../comparison.md:105
+#: ../../../comparison.md:130
 msgid "Buoyancy engine"
 msgstr ""
 
-#: ../../../comparison.md:134
+#: ../../../comparison.md:136
 msgid "ArrangePlugin"
 msgstr ""
 
-#: ../../../comparison.md:134
+#: ../../../comparison.md:137
 msgid "ContainPlugin"
 msgstr ""
 
-#: ../../../comparison.md:134
+#: ../../../comparison.md:137
 msgid "Partial port, [Issue](https://github.com/gazebosim/gz-sim/issues/162)"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:138
 msgid "EntitySemantics"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:139
 msgid "HydraPlugin"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:140
 msgid "JoyPlugin"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:140
 msgid "✓ Migrated as an Gazebo Launch plugin"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:141
 msgid "MisalignmentPlugin"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:142
 msgid "RubblePlugin"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:143
 msgid "StaticMapPlugin"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:144
 msgid "TransporterPlugin"
 msgstr ""
 
-#: ../../../comparison.md:137
+#: ../../../comparison.md:145
 msgid "WindPlugin"
 msgstr ""
 
-#: ../../../comparison.md:149
+#: ../../../comparison.md:151
 msgid "BreakableJointPlugin"
 msgstr ""
 
-#: ../../../comparison.md:149
+#: ../../../comparison.md:152
 msgid "CameraPlugin"
 msgstr ""
 
-#: ../../../comparison.md:149 ../../../comparison.md:152
-#: ../../../comparison.md:154 ../../../comparison.md:157
-#: ../../../comparison.md:163
+#: ../../../comparison.md:152 ../../../comparison.md:154
+#: ../../../comparison.md:157 ../../../comparison.md:163
+#: ../../../comparison.md:165
 msgid "[Issue](https://github.com/gazebosim/gz-sim/issues/49)"
 msgstr ""
 
-#: ../../../comparison.md:152
+#: ../../../comparison.md:153
 msgid "ContactPlugin"
 msgstr ""
 
-#: ../../../comparison.md:152
+#: ../../../comparison.md:154
 msgid "DepthCameraPlugin"
 msgstr ""
 
-#: ../../../comparison.md:154
+#: ../../../comparison.md:155
 msgid "FiducialCameraPlugin"
 msgstr ""
 
-#: ../../../comparison.md:154
+#: ../../../comparison.md:156
 msgid "ForceTorquePlugin"
 msgstr ""
 
-#: ../../../comparison.md:154
+#: ../../../comparison.md:157
 msgid "GpuRayPlugin"
 msgstr ""
 
-#: ../../../comparison.md:157
+#: ../../../comparison.md:158
 msgid "ImuSensorPlugin"
 msgstr ""
 
-#: ../../../comparison.md:157
+#: ../../../comparison.md:159
 msgid "LensFlareSensorPlugin"
 msgstr ""
 
-#: ../../../comparison.md:157
+#: ../../../comparison.md:160
 msgid "MagnetometerPlugin"
 msgstr ""
 
-#: ../../../comparison.md:157
+#: ../../../comparison.md:161
 msgid "OpticalTactilePlugin"
 msgstr ""
 
-#: ../../../comparison.md:157
+#: ../../../comparison.md:162
 msgid "PressurePlugin"
 msgstr ""
 
-#: ../../../comparison.md:157
+#: ../../../comparison.md:163
 msgid "RayPlugin"
 msgstr ""
 
-#: ../../../comparison.md:163
+#: ../../../comparison.md:164
 msgid "RaySensorNoisePlugin"
 msgstr ""
 
-#: ../../../comparison.md:163
+#: ../../../comparison.md:164
 msgid "✕ Use SDF"
 msgstr ""
 
-#: ../../../comparison.md:163
+#: ../../../comparison.md:165
 msgid "SonarPlugin"
 msgstr ""
 
-#: ../../../comparison.md:169
+#: ../../../comparison.md:171
 msgid "AmbientOcclusionVisualPlugin"
 msgstr ""
 
-#: ../../../comparison.md:169
+#: ../../../comparison.md:172
 msgid "BlinkVisualPlugin"
 msgstr ""
 
-#: ../../../comparison.md:169
+#: ../../../comparison.md:173
 msgid "HeightmapLODPlugin"
 msgstr ""
 
-#: ../../../comparison.md:169
+#: ../../../comparison.md:174
 msgid "ShaderParamVisualPlugin"
 msgstr ""
 
-#: ../../../comparison.md:178
+#: ../../../comparison.md:180
 msgid "CessnaGUIPlugin"
 msgstr ""
 
-#: ../../../comparison.md:178
+#: ../../../comparison.md:181
 msgid "KeyboardGUIPlugin"
 msgstr ""
 
-#: ../../../comparison.md:178
+#: ../../../comparison.md:181
 msgid "`gz::gui::KeyPublisher`"
 msgstr ""
 
-#: ../../../comparison.md:181
+#: ../../../comparison.md:182
 msgid "LookAtDemoPlugin"
 msgstr ""
 
-#: ../../../comparison.md:181
+#: ../../../comparison.md:183
 msgid "TimerGUIPlugin"
 msgstr ""
 
-#: ../../../comparison.md:187
+#: ../../../comparison.md:189
 msgid "ColladaWorldExporter"
 msgstr ""
 
-#: ../../../comparison.md:187
+#: ../../../comparison.md:190
 msgid "ModelPropShop"
 msgstr ""
 
-#: ../../../comparison.md:187
+#: ../../../comparison.md:190
 msgid "[✓](https://gazebosim.org/api/gazebo/5.4/model_photo_shoot.html)"
 msgstr ""
 
-#: ../../../comparison.md:190
+#: ../../../comparison.md:191
 msgid "RestUiPlugin"
 msgstr ""
 
-#: ../../../comparison.md:190
+#: ../../../comparison.md:192
 msgid "RestWebPlugin"
 msgstr ""
 
-#: ../../../comparison.md:190
+#: ../../../comparison.md:193
 msgid "StopWorldPlugin"
 msgstr ""
 
@@ -808,205 +912,205 @@ msgstr ""
 msgid "GUI"
 msgstr ""
 
-#: ../../../comparison.md:197
+#: ../../../comparison.md:199
 msgid "Play / pause / step"
 msgstr ""
 
-#: ../../../comparison.md:197
+#: ../../../comparison.md:200
 msgid "Reset world / models"
 msgstr ""
 
-#: ../../../comparison.md:197
+#: ../../../comparison.md:200
 msgid "[Issue](https://github.com/gazebosim/gz-sim/issues/203)"
 msgstr ""
 
-#: ../../../comparison.md:200
+#: ../../../comparison.md:201
 msgid "World stats"
 msgstr ""
 
-#: ../../../comparison.md:200
+#: ../../../comparison.md:202
 msgid "Topic echo"
 msgstr ""
 
-#: ../../../comparison.md:200
+#: ../../../comparison.md:203
 msgid "Image viewer"
 msgstr ""
 
-#: ../../../comparison.md:200
+#: ../../../comparison.md:204
 msgid "Translate / rotate"
 msgstr ""
 
-#: ../../../comparison.md:200
+#: ../../../comparison.md:205
 msgid "Scale models"
 msgstr ""
 
-#: ../../../comparison.md:200
+#: ../../../comparison.md:205
 msgid "[Issue](https://github.com/gazebosim/gz-sim/issues/195)"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:206
 msgid "Insert models from Fuel"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:206
 msgid "Partial support"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:207
 msgid "Insert models from disk"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:208
 msgid "Insert simple shapes"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:209
 msgid "Insert simple lights"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:210
 msgid "Delete models"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:211
 msgid "World tree"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:212
 msgid "Scene properties"
 msgstr ""
 
-#: ../../../comparison.md:205
+#: ../../../comparison.md:212
 msgid "[Issue](https://github.com/gazebosim/gz-sim/issues/246)"
 msgstr ""
 
-#: ../../../comparison.md:212
+#: ../../../comparison.md:213
 msgid "Log recording / playback"
 msgstr ""
 
-#: ../../../comparison.md:212
+#: ../../../comparison.md:214
 msgid "Plotting"
 msgstr ""
 
-#: ../../../comparison.md:212
+#: ../../../comparison.md:215
 msgid "Video recording"
 msgstr ""
 
-#: ../../../comparison.md:212
+#: ../../../comparison.md:216
 msgid "Screenshot"
 msgstr ""
 
-#: ../../../comparison.md:212
+#: ../../../comparison.md:216
 msgid "[✓](https://gazebosim.org/api/gui/3.5/screenshot.html)"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:217
 msgid "View angles"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:218
 msgid "Apply force / torque"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:219
 msgid "Visualize as transparent"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:220
 msgid "Visualize as wireframe"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:221
 msgid "Visualize joints"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:222
 msgid "Visualize collisions"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:223
 msgid "Visualize inertia"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:224
 msgid "Visualize CoM"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:225
 msgid "Visualize contacts"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:226
 msgid "Visualize lights"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:227
 msgid "Follow / move to"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:228
 msgid "Copy / paste"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:229
 msgid "Building editor"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:230
 msgid "Model editor"
 msgstr ""
 
-#: ../../../comparison.md:216
+#: ../../../comparison.md:230
 msgid ""
 "[Issues](https://github.com/gazebosim/gz-sim/issues?"
 "q=is%3Aissue+is%3Aopen+label%3Aeditor)"
 msgstr ""
 
-#: ../../../comparison.md:230
+#: ../../../comparison.md:231
 msgid "FPS view control"
 msgstr ""
 
-#: ../../../comparison.md:230
+#: ../../../comparison.md:232
 msgid "Orthographic projection"
 msgstr ""
 
-#: ../../../comparison.md:230
+#: ../../../comparison.md:233
 msgid "Undo / redo"
 msgstr ""
 
-#: ../../../comparison.md:230
+#: ../../../comparison.md:233
 msgid "[Issue](https://github.com/gazebosim/gz-sim/issues/104)"
 msgstr ""
 
-#: ../../../comparison.md:233
+#: ../../../comparison.md:234
 msgid "Save world"
 msgstr ""
 
-#: ../../../comparison.md:233
+#: ../../../comparison.md:235
 msgid "Save GUI configuration"
 msgstr ""
 
-#: ../../../comparison.md:233
+#: ../../../comparison.md:236
 msgid "Color scheme and themes"
 msgstr ""
 
-#: ../../../comparison.md:233
+#: ../../../comparison.md:237
 msgid "Position, resize and configure widgets"
 msgstr ""
 
-#: ../../../comparison.md:233
+#: ../../../comparison.md:238
 msgid "Load GUI plugins from menu"
 msgstr ""
 
-#: ../../../comparison.md:233
+#: ../../../comparison.md:239
 msgid "Edit model pose"
 msgstr ""
 
-#: ../../../comparison.md:233
+#: ../../../comparison.md:240
 msgid "Edit light properties"
 msgstr ""
 
-#: ../../../comparison.md:233
+#: ../../../comparison.md:241
 msgid "Edit physics properties"
 msgstr ""
 
@@ -1021,51 +1125,51 @@ msgid ""
 "in Gazebo."
 msgstr ""
 
-#: ../../../comparison.md:249
+#: ../../../comparison.md:251
 msgid "ODE engine"
 msgstr ""
 
-#: ../../../comparison.md:249 ../../../comparison.md:251
+#: ../../../comparison.md:251 ../../../comparison.md:254
 msgid "[Issue](https://github.com/gazebosim/gz-physics/issues/63)"
 msgstr ""
 
-#: ../../../comparison.md:251
+#: ../../../comparison.md:252
 msgid "Bullet engine"
 msgstr ""
 
-#: ../../../comparison.md:251
+#: ../../../comparison.md:253
 msgid "DART engine"
 msgstr ""
 
-#: ../../../comparison.md:251
+#: ../../../comparison.md:253
 msgid "✓ Plugin shipped with gz-physics"
 msgstr ""
 
-#: ../../../comparison.md:251
+#: ../../../comparison.md:254
 msgid "Simbody engine"
 msgstr ""
 
-#: ../../../comparison.md:254
+#: ../../../comparison.md:255
 msgid "TPE engine"
 msgstr ""
 
-#: ../../../comparison.md:254 ../../../comparison.md:267
+#: ../../../comparison.md:256 ../../../comparison.md:272
 msgid "Custom engine plugins"
 msgstr ""
 
-#: ../../../comparison.md:254
+#: ../../../comparison.md:257
 msgid "Collide bitmasks"
 msgstr ""
 
-#: ../../../comparison.md:254
+#: ../../../comparison.md:258
 msgid "Restitution coefficient"
 msgstr ""
 
-#: ../../../comparison.md:254
+#: ../../../comparison.md:259
 msgid "Collision detector"
 msgstr ""
 
-#: ../../../comparison.md:254
+#: ../../../comparison.md:260
 msgid "Solver"
 msgstr ""
 
@@ -1079,79 +1183,79 @@ msgid ""
 "can be integrated without changing the core source code."
 msgstr ""
 
-#: ../../../comparison.md:267
+#: ../../../comparison.md:269
 msgid "Ogre 1.x engine"
 msgstr ""
 
-#: ../../../comparison.md:267
+#: ../../../comparison.md:270
 msgid "Ogre 2.x engine"
 msgstr ""
 
-#: ../../../comparison.md:267
+#: ../../../comparison.md:271
 msgid "Optix engine"
 msgstr ""
 
-#: ../../../comparison.md:267
+#: ../../../comparison.md:271
 msgid "✓ Partial support"
 msgstr ""
 
-#: ../../../comparison.md:267
+#: ../../../comparison.md:272
 msgid "[✓](https://gazebosim.org/api/rendering/10/renderingplugin.html)"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:273
 msgid "Sky"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:274
 msgid "Fog"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:275
 msgid "Material scripts"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:275
 msgid "✓ (Ogre 1.x scripts)"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:275
 msgid "Does not apply"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:276
 msgid "Physically Based Rendering (PBR)"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:276
 msgid "✓ (with engines that support it, like Ogre 2)"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:277
 msgid "Normal maps"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:278
 msgid "Environment maps"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:279
 msgid "Global Illumination"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:280
 msgid "Lightmaps"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:281
 msgid "Particle effects"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:282
 msgid "Render order"
 msgstr ""
 
-#: ../../../comparison.md:272
+#: ../../../comparison.md:283
 msgid "Projector"
 msgstr ""
 
@@ -1187,25 +1291,25 @@ msgstr ""
 msgid "Platform"
 msgstr ""
 
-#: ../../../comparison.md:299
+#: ../../../comparison.md:301
 msgid "Ubuntu"
 msgstr ""
 
-#: ../../../comparison.md:299
+#: ../../../comparison.md:302
 msgid "OSX"
 msgstr ""
 
-#: ../../../comparison.md:299
+#: ../../../comparison.md:302
 msgid ""
 "Most of the stack works, outstanding issues: [render window](https://"
 "github.com/gazebosim/gz-sim/issues/44)"
 msgstr ""
 
-#: ../../../comparison.md:302
+#: ../../../comparison.md:303
 msgid "Windows"
 msgstr ""
 
-#: ../../../comparison.md:302
+#: ../../../comparison.md:303
 msgid ""
 "All libraries compile, low-level libraries function well: [Issue](https://"
 "github.com/gazebosim/gz-sim/issues/168)"
@@ -1215,62 +1319,62 @@ msgstr ""
 msgid "Others"
 msgstr ""
 
-#: ../../../comparison.md:307
+#: ../../../comparison.md:310
 msgid "Log / playback"
 msgstr ""
 
-#: ../../../comparison.md:307
+#: ../../../comparison.md:311
 msgid "Web client (GzWeb)"
 msgstr ""
 
-#: ../../../comparison.md:307
+#: ../../../comparison.md:312
 msgid "COLLADA meshes"
 msgstr ""
 
-#: ../../../comparison.md:307
+#: ../../../comparison.md:313
 msgid "OBJ meshes"
 msgstr ""
 
-#: ../../../comparison.md:307
+#: ../../../comparison.md:314
 msgid "STL meshes"
 msgstr ""
 
-#: ../../../comparison.md:307
+#: ../../../comparison.md:315
 msgid "USD meshes"
 msgstr ""
 
-#: ../../../comparison.md:307
+#: ../../../comparison.md:315
 msgid ""
 "[✓](https://github.com/gazebosim/sdformat/tree/sdf12/examples/usdConverter)"
 msgstr ""
 
-#: ../../../comparison.md:315
+#: ../../../comparison.md:316
 msgid "Code introspection"
 msgstr ""
 
-#: ../../../comparison.md:315
+#: ../../../comparison.md:316
 msgid ""
 "All simulation state is accessible from system plugins or through the "
 "`SceneBroadcaster`'s state topic"
 msgstr ""
 
-#: ../../../comparison.md:316
+#: ../../../comparison.md:317
 msgid "Distribute simulation across processes"
 msgstr ""
 
-#: ../../../comparison.md:316
+#: ../../../comparison.md:317
 msgid "(coming up)"
 msgstr ""
 
-#: ../../../comparison.md:316
+#: ../../../comparison.md:318
 msgid "Incrementally load levels"
 msgstr ""
 
-#: ../../../comparison.md:316
+#: ../../../comparison.md:319
 msgid "Online model database"
 msgstr ""
 
-#: ../../../comparison.md:316
+#: ../../../comparison.md:319
 msgid "[gazebo_models repository](https://github.com/osrf/gazebo_models/)"
 msgstr ""
 
@@ -1278,56 +1382,56 @@ msgstr ""
 msgid "[Gazebo Fuel](https://app.gazebosim.org/fuel/models)"
 msgstr ""
 
-#: ../../../comparison.md:319
+#: ../../../comparison.md:320
 msgid "Saved simulation states"
 msgstr ""
 
-#: ../../../comparison.md:319
+#: ../../../comparison.md:320
 msgid "[Issue](https://github.com/gazebosim/gz-sim/issues/137)"
 msgstr ""
 
-#: ../../../comparison.md:320
+#: ../../../comparison.md:321
 msgid "Sphere, cylinder and box primitives"
 msgstr ""
 
-#: ../../../comparison.md:320
+#: ../../../comparison.md:322
 msgid "Ellipsoid and capsule primitives"
 msgstr ""
 
-#: ../../../comparison.md:320
+#: ../../../comparison.md:323
 msgid "Hydrodynamics"
 msgstr ""
 
-#: ../../../comparison.md:320
+#: ../../../comparison.md:324
 msgid "Ocean currents"
 msgstr ""
 
-#: ../../../comparison.md:320
+#: ../../../comparison.md:325
 msgid "Test fixture"
 msgstr ""
 
-#: ../../../comparison.md:320
+#: ../../../comparison.md:325
 msgid "[✓](https://gazebosim.org/api/sim/10/test_fixture.html)"
 msgstr ""
 
-#: ../../../comparison.md:325
+#: ../../../comparison.md:326
 msgid "Spherical coordinates"
 msgstr ""
 
-#: ../../../comparison.md:325
+#: ../../../comparison.md:327
 msgid "Generic comms system"
 msgstr ""
 
-#: ../../../comparison.md:325
+#: ../../../comparison.md:327
 msgid ""
 "[✓](https://github.com/gazebosim/gz-sim/blob/gz-sim10/examples/worlds/"
 "perfect_comms.sdf)"
 msgstr ""
 
-#: ../../../comparison.md:327
+#: ../../../comparison.md:328
 msgid "Acoustic communication"
 msgstr ""
 
-#: ../../../comparison.md:327
+#: ../../../comparison.md:329
 msgid "Static linked plugins"
 msgstr ""
