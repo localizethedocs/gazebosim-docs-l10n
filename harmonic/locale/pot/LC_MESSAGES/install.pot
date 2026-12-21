@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo harmonic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -163,103 +163,104 @@ msgstr ""
 msgid "Version"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:61
 msgid "gz-cmake"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:61
 msgid "3.x"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:62
 msgid "gz-common"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:62
 msgid "5.x"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:63
 msgid "gz-fuel-tools"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:63
 msgid "9.x"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:64
 msgid "gz-sim"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:64 ../../../install.md:65 ../../../install.md:71
+#: ../../../install.md:72
 msgid "8.x"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:65
 msgid "gz-gui"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:66
 msgid "gz-launch"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:66 ../../../install.md:67 ../../../install.md:69
 msgid "7.x"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:67
 msgid "gz-math"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:68
 msgid "gz-msgs"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:68
 msgid "10.x"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:69
 msgid "gz-physics"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:70
 msgid "gz-plugin"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:70 ../../../install.md:73 ../../../install.md:75
 msgid "2.x"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:71
 msgid "gz-rendering"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:72
 msgid "gz-sensors"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:73
 msgid "gz-tools"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:74
 msgid "gz-transport"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:74
 msgid "13.x"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:75
 msgid "gz-utils"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:76
 msgid "sdformat"
 msgstr ""
 
-#: ../../../install.md:59
+#: ../../../install.md:76
 msgid "14.x"
 msgstr ""
 
