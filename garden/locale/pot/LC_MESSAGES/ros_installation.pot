@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo garden\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:14+0000\n"
+"POT-Creation-Date: 2026-12-21 18:42+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -114,7 +114,7 @@ msgstr ""
 msgid "**Gz Jetty (LTS)**"
 msgstr ""
 
-#: ../../../ros_installation.md:45
+#: ../../../ros_installation.md:47
 msgid "**ROS 2 Lyrical (LTS)**"
 msgstr ""
 
@@ -134,15 +134,15 @@ msgstr ""
 msgid "✅"
 msgstr ""
 
-#: ../../../ros_installation.md:47
+#: ../../../ros_installation.md:48
 msgid "**ROS 2 Kilted**"
 msgstr ""
 
-#: ../../../ros_installation.md:48
+#: ../../../ros_installation.md:49
 msgid "**ROS 2 Jazzy (LTS)**"
 msgstr ""
 
-#: ../../../ros_installation.md:49 ../../../ros_installation.md:207
+#: ../../../ros_installation.md:50 ../../../ros_installation.md:209
 msgid "**ROS 2 Humble (LTS)**"
 msgstr ""
 
@@ -150,7 +150,7 @@ msgstr ""
 msgid "**GZ Rotary (rolling)**"
 msgstr ""
 
-#: ../../../ros_installation.md:53
+#: ../../../ros_installation.md:55
 msgid "**ROS 2 Rolling** (*)"
 msgstr ""
 
