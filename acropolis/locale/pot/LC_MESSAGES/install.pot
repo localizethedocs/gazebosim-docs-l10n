@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo acropolis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:25+0000\n"
+"POT-Creation-Date: 2026-12-21 18:42+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -66,87 +66,88 @@ msgstr ""
 msgid "Version"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:24
 msgid "gz-cmake"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:24
 msgid "2.x"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:25
 msgid "gz-common"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:25 ../../../install.md:26 ../../../install.md:31
 msgid "3.x"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:26
 msgid "gz-fuel-tools"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:27
 msgid "gz-sim"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:27 ../../../install.md:28 ../../../install.md:32
+#: ../../../install.md:33 ../../../install.md:34 ../../../install.md:35
 msgid "1.x"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:28
 msgid "gz-gui"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:29
 msgid "gz-launch"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:29 ../../../install.md:36
 msgid "0.x"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:30
 msgid "gz-math"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:30 ../../../install.md:37
 msgid "6.x"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:31
 msgid "gz-msgs"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:32
 msgid "gz-physics"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:33
 msgid "gz-plugin"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:34
 msgid "gz-rendering"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:35
 msgid "gz-sensors"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:36
 msgid "gz-tools"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:37
 msgid "gz-transport"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:38
 msgid "sdformat"
 msgstr ""
 
-#: ../../../install.md:22
+#: ../../../install.md:38
 msgid "8.x"
 msgstr ""
 
