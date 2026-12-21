@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo edifice\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:42+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -122,99 +122,100 @@ msgstr ""
 msgid "Version"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:32
 msgid "ign-cmake"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:32
 msgid "2.x"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:33
 msgid "ign-common"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:33 ../../../install.md:37 ../../../install.md:40
 msgid "4.x"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:34
 msgid "ign-fuel-tools"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:34 ../../../install.md:38
 msgid "6.x"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:35
 msgid "ign-gazebo"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:35 ../../../install.md:36 ../../../install.md:42
+#: ../../../install.md:43
 msgid "5.x"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:36
 msgid "ign-gui"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:37
 msgid "ign-launch"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:38
 msgid "ign-math"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:39
 msgid "ign-msgs"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:39
 msgid "7.x"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:40
 msgid "ign-physics"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:41
 msgid "ign-plugin"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:41 ../../../install.md:44 ../../../install.md:46
 msgid "1.x"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:42
 msgid "ign-rendering"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:43
 msgid "ign-sensors"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:44
 msgid "ign-tools"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:45
 msgid "ign-transport"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:45
 msgid "10.x"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:46
 msgid "ign-utils"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:47
 msgid "sdformat"
 msgstr ""
 
-#: ../../../install.md:30
+#: ../../../install.md:47
 msgid "11.x"
 msgstr ""
 
