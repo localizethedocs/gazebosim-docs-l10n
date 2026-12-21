@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo harmonic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -92,7 +92,7 @@ msgstr ""
 msgid "Description"
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:22
+#: ../../../ros2_sim_interfaces.md:24
 msgid "`ResetSimulation`"
 msgstr ""
 
@@ -113,7 +113,7 @@ msgstr ""
 msgid "Reset the simulation to its initial state"
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:24
+#: ../../../ros2_sim_interfaces.md:25
 msgid "`StepSimulation`"
 msgstr ""
 
@@ -125,7 +125,7 @@ msgstr ""
 msgid "Step the simulation forward by a specified number of steps"
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:25
+#: ../../../ros2_sim_interfaces.md:26
 msgid "`GetSimulationState`"
 msgstr ""
 
@@ -137,7 +137,7 @@ msgstr ""
 msgid "Get the current simulation state (playing/paused/stopped)"
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:26
+#: ../../../ros2_sim_interfaces.md:27
 msgid "`SetSimulationState`"
 msgstr ""
 
@@ -149,7 +149,7 @@ msgstr ""
 msgid "Set the simulation state (play/pause/stop)"
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:27
+#: ../../../ros2_sim_interfaces.md:28
 msgid "`SimulateSteps`"
 msgstr ""
 
@@ -283,7 +283,7 @@ msgid ""
 "simulation at runtime."
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:94
+#: ../../../ros2_sim_interfaces.md:96
 msgid "`SpawnEntity`"
 msgstr ""
 
@@ -295,7 +295,7 @@ msgstr ""
 msgid "Spawn a new entity in the simulation at a specific location"
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:96
+#: ../../../ros2_sim_interfaces.md:97
 msgid "`DeleteEntity`"
 msgstr ""
 
@@ -355,7 +355,7 @@ msgid ""
 "state."
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:129
+#: ../../../ros2_sim_interfaces.md:131
 msgid "`GetEntityState`"
 msgstr ""
 
@@ -367,7 +367,7 @@ msgstr ""
 msgid "Get the pose and twist of a specific entity"
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:131
+#: ../../../ros2_sim_interfaces.md:132
 msgid "`GetEntitiesStates`"
 msgstr ""
 
@@ -379,7 +379,7 @@ msgstr ""
 msgid "Get the state for multiple entities (optionally filtered)"
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:132
+#: ../../../ros2_sim_interfaces.md:133
 msgid "`GetEntities`"
 msgstr ""
 
@@ -441,7 +441,7 @@ msgstr ""
 msgid "The following interfaces are used to set entity states."
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:163
+#: ../../../ros2_sim_interfaces.md:165
 msgid "`SetEntityState`"
 msgstr ""
 
@@ -503,7 +503,7 @@ msgid ""
 "services can be used to inspect supported features."
 msgstr ""
 
-#: ../../../ros2_sim_interfaces.md:195
+#: ../../../ros2_sim_interfaces.md:197
 msgid "`GetSimulatorFeatures`"
 msgstr ""
 

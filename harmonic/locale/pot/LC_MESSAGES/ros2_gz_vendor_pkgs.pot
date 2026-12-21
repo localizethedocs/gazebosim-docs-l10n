@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo harmonic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -86,7 +86,7 @@ msgstr ""
 msgid "Gazebo Library"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:39
+#: ../../../ros2_gz_vendor_pkgs.md:41
 msgid "[gz_cmake_vendor](https://github.com/gazebo-release/gz_cmake_vendor)"
 msgstr ""
 
@@ -94,7 +94,7 @@ msgstr ""
 msgid "[gz-cmake](https://github.com/gazebosim/gz-cmake)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:41
+#: ../../../ros2_gz_vendor_pkgs.md:42
 msgid "[gz_common_vendor](https://github.com/gazebo-release/gz_common_vendor)"
 msgstr ""
 
@@ -102,7 +102,7 @@ msgstr ""
 msgid "[gz-common](https://github.com/gazebosim/gz-common)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:42
+#: ../../../ros2_gz_vendor_pkgs.md:43
 msgid ""
 "[gz_fuel_tools_vendor](https://github.com/gazebo-release/"
 "gz_fuel_tools_vendor)"
@@ -112,7 +112,7 @@ msgstr ""
 msgid "[gz-fuel-tools](https://github.com/gazebosim/gz-fuel-tools)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:43
+#: ../../../ros2_gz_vendor_pkgs.md:44
 msgid "[gz_gui_vendor](https://github.com/gazebo-release/gz_gui_vendor)"
 msgstr ""
 
@@ -120,7 +120,7 @@ msgstr ""
 msgid "[gz-gui](https://github.com/gazebosim/gz-gui)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:44
+#: ../../../ros2_gz_vendor_pkgs.md:45
 msgid ""
 "[gz_launch_vendor](https://github.com/gazebo-release/gz_launch_vendor.git)"
 msgstr ""
@@ -129,7 +129,7 @@ msgstr ""
 msgid "[gz-launch](https://github.com/gazebosim/gz-launch)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:45
+#: ../../../ros2_gz_vendor_pkgs.md:46
 msgid "[gz_math_vendor](https://github.com/gazebo-release/gz_math_vendor.git)"
 msgstr ""
 
@@ -137,7 +137,7 @@ msgstr ""
 msgid "[gz-math](https://github.com/gazebosim/gz-math)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:46
+#: ../../../ros2_gz_vendor_pkgs.md:47
 msgid "[gz_msgs_vendor](https://github.com/gazebo-release/gz_msgs_vendor.git)"
 msgstr ""
 
@@ -145,7 +145,7 @@ msgstr ""
 msgid "[gz-msgs](https://github.com/gazebosim/gz-msgs)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:47
+#: ../../../ros2_gz_vendor_pkgs.md:48
 msgid ""
 "[gz_physics_vendor](https://github.com/gazebo-release/gz_physics_vendor.git)"
 msgstr ""
@@ -154,7 +154,7 @@ msgstr ""
 msgid "[gz-physics](https://github.com/gazebosim/gz-physics)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:48
+#: ../../../ros2_gz_vendor_pkgs.md:49
 msgid ""
 "[gz_plugin_vendor](https://github.com/gazebo-release/gz_plugin_vendor.git)"
 msgstr ""
@@ -163,7 +163,7 @@ msgstr ""
 msgid "[gz-plugin](https://github.com/gazebosim/gz-plugin)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:49
+#: ../../../ros2_gz_vendor_pkgs.md:50
 msgid ""
 "[gz_rendering_vendor](https://github.com/gazebo-release/"
 "gz_rendering_vendor.git)"
@@ -173,7 +173,7 @@ msgstr ""
 msgid "[gz-rendering](https://github.com/gazebosim/gz-rendering)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:50
+#: ../../../ros2_gz_vendor_pkgs.md:51
 msgid ""
 "[gz_sensors_vendor](https://github.com/gazebo-release/gz_sensors_vendor.git)"
 msgstr ""
@@ -182,7 +182,7 @@ msgstr ""
 msgid "[gz-sensors](https://github.com/gazebosim/gz-sensors)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:51
+#: ../../../ros2_gz_vendor_pkgs.md:52
 msgid "[gz_sim_vendor](https://github.com/gazebo-release/gz_sim_vendor.git)"
 msgstr ""
 
@@ -190,7 +190,7 @@ msgstr ""
 msgid "[gz-sim](https://github.com/gazebosim/gz-sim)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:52
+#: ../../../ros2_gz_vendor_pkgs.md:53
 msgid ""
 "[gz_tools_vendor](https://github.com/gazebo-release/gz_tools_vendor.git)"
 msgstr ""
@@ -199,7 +199,7 @@ msgstr ""
 msgid "[gz-tools](https://github.com/gazebosim/gz-tools)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:53
+#: ../../../ros2_gz_vendor_pkgs.md:54
 msgid ""
 "[gz_transport_vendor](https://github.com/gazebo-release/"
 "gz_transport_vendor.git)"
@@ -209,7 +209,7 @@ msgstr ""
 msgid "[gz-transport](https://github.com/gazebosim/gz-transport)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:54
+#: ../../../ros2_gz_vendor_pkgs.md:55
 msgid ""
 "[gz_utils_vendor](https://github.com/gazebo-release/gz_utils_vendor.git)"
 msgstr ""
@@ -218,7 +218,7 @@ msgstr ""
 msgid "[gz-utils](https://github.com/gazebosim/gz-utils)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:55
+#: ../../../ros2_gz_vendor_pkgs.md:56
 msgid ""
 "[sdformat_vendor](https://github.com/gazebo-release/sdformat_vendor.git)"
 msgstr ""
@@ -237,7 +237,7 @@ msgstr ""
 msgid "External Library"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:60
+#: ../../../ros2_gz_vendor_pkgs.md:62
 msgid ""
 "[gz_dartsim_vendor](https://github.com/gazebo-release/gz_dartsim_vendor.git)"
 msgstr ""
@@ -246,7 +246,7 @@ msgstr ""
 msgid "[dartsim](https://github.com/dartsim/dart)"
 msgstr ""
 
-#: ../../../ros2_gz_vendor_pkgs.md:62
+#: ../../../ros2_gz_vendor_pkgs.md:63
 msgid ""
 "[gz_ogre_next_vendor](https://github.com/gazebo-release/"
 "gz_ogre_next_vendor.git)"
