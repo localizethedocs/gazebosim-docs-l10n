@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo garden\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:14+0000\n"
+"POT-Creation-Date: 2026-12-21 18:42+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -136,12 +136,12 @@ msgstr ""
 msgid "Time Zone (optional)"
 msgstr ""
 
-#: ../../../governance.md:60
+#: ../../../governance.md:62
 msgid "Carlos Agüero"
 msgstr ""
 
-#: ../../../governance.md:60 ../../../governance.md:64
-#: ../../../governance.md:68
+#: ../../../governance.md:62 ../../../governance.md:65
+#: ../../../governance.md:69
 msgid "[Honu Robotics](https://honurobotics.com)"
 msgstr ""
 
@@ -162,14 +162,14 @@ msgstr ""
 msgid "CET (UTC+2)/CET (UTC+1)"
 msgstr ""
 
-#: ../../../governance.md:62
+#: ../../../governance.md:63
 msgid "Michael Carroll"
 msgstr ""
 
-#: ../../../governance.md:62 ../../../governance.md:63
-#: ../../../governance.md:65 ../../../governance.md:67
-#: ../../../governance.md:70 ../../../governance.md:81
-#: ../../../governance.md:83
+#: ../../../governance.md:63 ../../../governance.md:64
+#: ../../../governance.md:66 ../../../governance.md:68
+#: ../../../governance.md:71 ../../../governance.md:83
+#: ../../../governance.md:84
 msgid "[Intrinsic](https://www.intrinsic.ai/)"
 msgstr ""
 
@@ -181,7 +181,7 @@ msgstr ""
 msgid "CST (UTC-6)/CDT (UTC-5)"
 msgstr ""
 
-#: ../../../governance.md:63
+#: ../../../governance.md:64
 msgid "Ian Chen"
 msgstr ""
 
@@ -194,7 +194,7 @@ msgstr ""
 msgid "PST (UTC-8)/PDT (UTC-7)"
 msgstr ""
 
-#: ../../../governance.md:64
+#: ../../../governance.md:65
 msgid "Alejandro Hernández"
 msgstr ""
 
@@ -202,7 +202,7 @@ msgstr ""
 msgid "[ahcorde](https://github.com/ahcorde)"
 msgstr ""
 
-#: ../../../governance.md:65
+#: ../../../governance.md:66
 msgid "Jenn Nguyen"
 msgstr ""
 
@@ -210,11 +210,11 @@ msgstr ""
 msgid "[jennuine](https://github.com/jennuine)"
 msgstr ""
 
-#: ../../../governance.md:66
+#: ../../../governance.md:67
 msgid "Benjamin Perseghetti"
 msgstr ""
 
-#: ../../../governance.md:66
+#: ../../../governance.md:67
 msgid "[Rudis Labs](https://github.com/rudislabs)"
 msgstr ""
 
@@ -226,7 +226,7 @@ msgstr ""
 msgid "EST (UTC-5)/EDT (UTC-4)"
 msgstr ""
 
-#: ../../../governance.md:67
+#: ../../../governance.md:68
 msgid "Steve Peters"
 msgstr ""
 
@@ -234,7 +234,7 @@ msgstr ""
 msgid "[scpeters](https://github.com/scpeters)"
 msgstr ""
 
-#: ../../../governance.md:68
+#: ../../../governance.md:69
 msgid "Jose Luis Rivero"
 msgstr ""
 
@@ -242,11 +242,11 @@ msgstr ""
 msgid "[jrivero](https://github.com/j-rivero)"
 msgstr ""
 
-#: ../../../governance.md:69
+#: ../../../governance.md:70
 msgid "Silvio Traversaro"
 msgstr ""
 
-#: ../../../governance.md:69
+#: ../../../governance.md:70
 msgid "[Italian Institute of Technology](https://www.iit.it)"
 msgstr ""
 
@@ -258,7 +258,7 @@ msgstr ""
 msgid "CEST (UTC+2)/CET (UTC+1)"
 msgstr ""
 
-#: ../../../governance.md:70
+#: ../../../governance.md:71
 msgid "Addisu Z. Taddese"
 msgstr ""
 
@@ -280,7 +280,7 @@ msgid ""
 "the following individuals:"
 msgstr ""
 
-#: ../../../governance.md:81
+#: ../../../governance.md:83
 msgid "Arjo Chakravarty"
 msgstr ""
 
@@ -292,7 +292,7 @@ msgstr ""
 msgid "SST (UTC+8)"
 msgstr ""
 
-#: ../../../governance.md:83
+#: ../../../governance.md:84
 msgid "Shameek Ganguly"
 msgstr ""
 
@@ -300,11 +300,11 @@ msgstr ""
 msgid "[shameekganguly](https://github.com/shameekganguly)"
 msgstr ""
 
-#: ../../../governance.md:84
+#: ../../../governance.md:85
 msgid "Saurabh Kamat"
 msgstr ""
 
-#: ../../../governance.md:84
+#: ../../../governance.md:85
 msgid "[ROS-Industrial](https://rosindustrial.org/)"
 msgstr ""
 
