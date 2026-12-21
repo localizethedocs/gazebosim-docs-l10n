@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gazebo acropolis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:25+0000\n"
+"POT-Creation-Date: 2026-12-21 18:42+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -79,55 +79,55 @@ msgstr ""
 msgid "Gazebo Versions"
 msgstr ""
 
-#: ../../../getstarted.md:32
+#: ../../../getstarted.md:34
 msgid "Ubuntu 26.04 Resolute"
 msgstr ""
 
-#: ../../../getstarted.md:32
+#: ../../../getstarted.md:34
 msgid ""
 "[Gazebo Jetty](/docs/jetty/install_ubuntu){.external} (recommended, also if "
 "using ROS 2 Lyrical) and [Gazebo Rotary](/docs/rotary/install_ubuntu)"
 "{.external} (recommended if using ROS 2 Rolling)"
 msgstr ""
 
-#: ../../../getstarted.md:34
+#: ../../../getstarted.md:35
 msgid "Ubuntu 24.04 Noble"
 msgstr ""
 
-#: ../../../getstarted.md:34
+#: ../../../getstarted.md:35
 msgid ""
 "[Gazebo Jetty](/docs/jetty/install_ubuntu){.external} (recommended) and "
 "[Gazebo Harmonic](/docs/harmonic/install_ubuntu){.external} (recommended if "
 "using ROS 2 Jazzy)"
 msgstr ""
 
-#: ../../../getstarted.md:35
+#: ../../../getstarted.md:36
 msgid "Ubuntu 22.04 Jammy"
 msgstr ""
 
-#: ../../../getstarted.md:35
+#: ../../../getstarted.md:36
 msgid ""
 "[Gazebo Harmonic](/docs/harmonic/install_ubuntu){.external} (recommended) "
 "and [Gazebo Fortress](/docs/fortress/install_ubuntu){.external} (recommended "
 "if using ROS 2 Humble)"
 msgstr ""
 
-#: ../../../getstarted.md:36
+#: ../../../getstarted.md:37
 msgid "macOS Sequoia arm64 (until August 2027)"
 msgstr ""
 
-#: ../../../getstarted.md:36
+#: ../../../getstarted.md:37
 msgid ""
 "[Gazebo Jetty](/docs/jetty/install_osx){.external} (recommended), [Gazebo "
 "Harmonic](/docs/harmonic/install_osx){.external} and [Gazebo Fortress](/docs/"
 "fortress/install_osx){.external}"
 msgstr ""
 
-#: ../../../getstarted.md:37
+#: ../../../getstarted.md:38
 msgid "Windows"
 msgstr ""
 
-#: ../../../getstarted.md:37
+#: ../../../getstarted.md:38
 msgid ""
 "Experimental support for [Gazebo Jetty](/docs/jetty/install_windows)"
 "{.external} via conda-forge and Pixi. There are known runtime issues, [see "
@@ -320,4 +320,35 @@ msgid ""
 "may be buggy and interaction with certain GUI elements may cause the GUI to "
 "crash. Please ticket an issue at https://github.com/gazebosim/gz-sim/ if you "
 "run into GUI problems on macOS."
+msgstr ""
+
+#: ../../../getstarted.md:145
+msgid "Citing Gazebo"
+msgstr ""
+
+#: ../../../getstarted.md:147
+msgid ""
+"If you use Gazebo in academic work, please cite the original Gazebo paper:"
+msgstr ""
+
+#: ../../../getstarted.md:149
+msgid ""
+"@inproceedings{koenig2004design,\n"
+"  title     = {Design and use paradigms for {Gazebo}, an open-source multi-"
+"robot simulator},\n"
+"  author    = {Koenig, Nathan and Howard, Andrew},\n"
+"  booktitle = {2004 IEEE/RSJ International Conference on Intelligent Robots "
+"and Systems (IROS)},\n"
+"  volume    = {3},\n"
+"  pages     = {2149--2154},\n"
+"  year      = {2004},\n"
+"  publisher = {IEEE},\n"
+"  doi       = {10.1109/IROS.2004.1389727}\n"
+"}\n"
+msgstr ""
+
+#: ../../../getstarted.md:162
+msgid ""
+"The paper is also available on [IEEE Xplore](https://ieeexplore.ieee.org/"
+"abstract/document/1389727/)."
 msgstr ""
